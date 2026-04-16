@@ -1,4 +1,4 @@
-# ☕ Java Programming — Learning Repository
+# ☕ Java Programming 
 
 ![Language](https://img.shields.io/badge/Language-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Build](https://img.shields.io/badge/Build-Maven-C71A36?style=flat-square&logo=apachemaven)
